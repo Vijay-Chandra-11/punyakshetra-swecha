@@ -1,15 +1,9 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "punyaksetra-samacharamu"
+name = "punyaksetra_samacharamu"
 version = "0.1.0"
-description = "Default template for PDM package"
-authors = [
-    {name = "Vijay-Chandra-11", email = "vijaychandravinnakota11@gmail.com"},
-]
+requires-python = ">=3.8"
 dependencies = []
-requires-python = "==3.13.*"
-readme = "README.md"
-license = {text = "AGPLv3"}
-
-
-[tool.pdm]
-distribution = false
