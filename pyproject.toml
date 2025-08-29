@@ -1,63 +1,27 @@
-# This file defines the project's metadata and build system requirements.
-# It is the standard configuration file for modern Python projects.
-
 [build-system]
-# Specifies the tools needed to build your project.
-# Setuptools is a standard and reliable choice.
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=65.5.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-# Core metadata for your project.
-name = "punyaksetra_samacharamu"
-version = "0.1.0" # You can start with 0.1.0 and increment as you release new versions.
-authors = [
-  { name="Vijay", email="vijay1108@example.com" }, # IMPORTANT: Replace with your actual name and email.
-]
+name = "punyaksetra-samacharamu"
+version = "0.1.0"
 description = "A project to provide information about sacred places in Telugu."
+authors = [
+    { name = "Vijay", email = "vijaychandravinnakota11@gmail.com" }
+]
+license = { text = "AGPL-3.0-or-later" }
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "AGPL-3.0-or-later" }
+dependencies = []
 
-# Classifiers help users find your project by categorizing it.
-# See a full list at https://pypi.org/classifiers/
-classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
-    "Operating System :: OS Independent",
-    "Topic :: Religion",
-    "Natural Language :: Telugu",
-]
+[tool.setuptools]
+package-dir = {"" = "src"}
 
-# Add your project's dependencies here.
-# For example: dependencies = ["fastapi", "requests", "beautifulsoup4"]
-dependencies = [
-    # "requests",
-    # "flask",
-    # "django",
-]
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["punyaksetra*"]
+exclude = ["tests*"]
 
 [project.urls]
-# Provides helpful links related to your project.
-Homepage = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
-"Bug Tracker" = "https://gitlab.com/vijay1108/punyaksetra-samacharamu/-/issues"
-Repository = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
-
-# Optional, but recommended: Configuration for development tools like Ruff.
-[tool.ruff]
-# Enable Pyflakes and pycodestyle rules.
-select = ["E", "F"]
-ignore = []
-
-# Assume Python 3.10.
-target-version = "py310"
-
-[tool.ruff.format]
-# Use double quotes for strings.
-quote-style = "double"
-
+Homepage = "https://code.swecha.org/vijay1108/punyaksetra-samacharamu"
+Repository = "https://code.swecha.org/vijay1108/punyaksetra-samacharamu.git"
