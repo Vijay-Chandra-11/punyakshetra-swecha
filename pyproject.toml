@@ -1,9 +1,62 @@
+# This file defines the project's metadata and build system requirements.
+# It is the standard configuration file for modern Python projects.
+
 [build-system]
+# Specifies the tools needed to build your project.
+# Setuptools is a standard and reliable choice.
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
+# Core metadata for your project.
 name = "punyaksetra_samacharamu"
-version = "0.1.0"
+version = "0.1.0" # You can start with 0.1.0 and increment as you release new versions.
+authors = [
+  { name="V Vijay Chandra", email="vijaychandravinnakota11@gmail.com" }, # IMPORTANT: Replace with your actual name and email.
+]
+description = "A project to provide information about sacred places in Telugu."
+readme = "README.md"
 requires-python = ">=3.8"
-dependencies = []
+license = { text = "AGPL-3.0-or-later" } # Specifies the license for the project.
+
+# Classifiers help users find your project by categorizing it.
+# See a full list at https://pypi.org/classifiers/
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Operating System :: OS Independent",
+    "Topic :: Religion",
+    "Natural Language :: Telugu",
+]
+
+# Add your project's dependencies here.
+# For example: dependencies = ["fastapi", "requests", "beautifulsoup4"]
+dependencies = [
+    # "requests",
+    # "flask",
+]
+
+[project.urls]
+# Provides helpful links related to your project.
+Homepage = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
+"Bug Tracker" = "https://gitlab.com/vijay1108/punyaksetra-samacharamu/-/issues"
+Repository = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
+
+# Optional, but recommended: Configuration for development tools like Ruff.
+[tool.ruff]
+# Enable Pyflakes (F) and pycodestyle (E, W) rules.
+select = ["E", "F", "W"]
+ignore = []
+
+# Assume Python 3.10 for formatting and linting.
+target-version = "py310"
+
+[tool.ruff.format]
+# Use double quotes for strings for consistency.
+quote-style = "double"
+
