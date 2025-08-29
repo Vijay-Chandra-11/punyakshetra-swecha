@@ -1,16 +1,8 @@
-[metadata]
-version = "1.0"
-description = "punyaksetra-samacharamu"
-authors = ["V Vijay Chandra <vijaychandravinnakota11@gmail.com>"]
-license = "AGPLv3"
+version = 1
+revision = 2
+requires-python = ">=3.8"
 
-[options]
-packages = find:
-install_requires = [
-    "flask",
-    "requests",
-]
-
-[build-system]
-requires = ["setuptools", "wheel"]
-build-backend = "setuptools.build_meta"
+[[package]]
+name = "punyaksetra-samacharamu"
+version = "0.1.0"
+source = { editable = "." }
