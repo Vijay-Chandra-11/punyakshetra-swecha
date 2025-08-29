@@ -17,7 +17,7 @@ authors = [
 description = "A project to provide information about sacred places in Telugu."
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "AGPL-3.0-or-later" } # Specifies the license for the project.
+license = { text = "AGPL-3.0-or-later" }
 
 # Classifiers help users find your project by categorizing it.
 # See a full list at https://pypi.org/classifiers/
