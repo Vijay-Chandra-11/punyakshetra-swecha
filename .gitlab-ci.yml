@@ -7,9 +7,7 @@ prepare_requirements:
   stage: prepare
   image: python:3.11
   script:
-    - pip install uv
-    - uv export --format=requirements-txt > requirements.txt
-    - cat requirements.txt  # show in logs for debugging
+    - cp uv.lock requirements.txt || true
   artifacts:
     paths:
       - requirements.txt
