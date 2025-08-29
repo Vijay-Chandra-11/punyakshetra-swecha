@@ -1,27 +1,40 @@
 [build-system]
-requires = ["setuptools>=65.5.0", "wheel"]
+requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "punyaksetra-samacharamu"
 version = "0.1.0"
-description = "A project to provide information about sacred places in Telugu."
+description = "A Vite + React + TypeScript project for temple-related media archiving."
 authors = [
-    { name = "Vijay", email = "vijaychandravinnakota11@gmail.com" }
+    { name="V Vijay Chandra", email="vijaychandravinnakota11@gmail.com" }
 ]
-license = { text = "AGPL-3.0-or-later" }
-readme = "README.md"
 requires-python = ">=3.8"
+readme = "README.md"
 dependencies = []
 
-[tool.setuptools]
-package-dir = {"" = "src"}
+[tool.black]
+line-length = 88
+target-version = ["py38"]
 
-[tool.setuptools.packages.find]
-where = ["src"]
-include = ["punyaksetra*"]
-exclude = ["tests*"]
+[tool.isort]
+profile = "black"
 
-[project.urls]
-Homepage = "https://code.swecha.org/vijay1108/punyaksetra-samacharamu"
-Repository = "https://code.swecha.org/vijay1108/punyaksetra-samacharamu.git"
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+ignore_missing_imports = true
+strict = true
+
+[tool.pdm]
+[tool.pdm.dev-dependencies]
+lint = ["black", "isort", "ruff", "mypy"]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "isort",
+    "ruff",
+    "mypy"
+]
