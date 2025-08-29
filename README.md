@@ -1,7 +1,5 @@
 # Punyaksetra Samacharamu - Sacred Temple Heritage Archive
 
-![Punyaksetra Samacharamu](https://lovable.dev/opengraph-image-p98pqg.png)
-
 **Punyaksetra Samacharamu** is a modern, community-driven web application dedicated to preserving the sacred heritage of temples through a digital archive. It empowers users to contribute photos, videos, audio recordings, and stories, creating a rich, collaborative resource for devotees, scholars, and future generations.
 
 ---
