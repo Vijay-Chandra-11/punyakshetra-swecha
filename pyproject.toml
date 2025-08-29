@@ -1,22 +1,15 @@
-[build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
-
 [project]
-name = "punyaksetra_samacharamu"
-version = "0.0.1"
+name = "punyaksetra-samacharamu"
+version = "0.1.0"
+description = "Default template for PDM package"
 authors = [
-  { name="Your Name", email="you@example.com" },
+    {name = "Vijay-Chandra-11", email = "vijaychandravinnakota11@gmail.com"},
 ]
-description = "A project to provide information about sacred places."
+dependencies = []
+requires-python = "==3.13.*"
 readme = "README.md"
-requires-python = ">=3.8"
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
-    "Operating System :: OS Independent",
-]
+license = {text = "GNU"}
 
-[project.urls]
-Homepage = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
-Issues = "https://gitlab.com/vijay1108/punyaksetra-samacharamu/-/issues"
+
+[tool.pdm]
+distribution = false
