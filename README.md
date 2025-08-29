@@ -41,8 +41,8 @@ You need to have [Bun](https://bun.sh/docs/installation) or [Node.js](https://no
 
 1.  **Clone the repository:**
     ```sh
-    git clone <YOUR_REPOSITORY_URL>
-    cd <PROJECT_DIRECTORY>
+    git clone https://code.swecha.org/vijay1108/punyaksetra-samacharamu.git
+    cd punyaksetra-samacharamu
     ```
 
 2.  **Install dependencies (Bun is recommended):**
