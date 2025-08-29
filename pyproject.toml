@@ -63,3 +63,8 @@ target-version = "py310"
 # Use double quotes for strings for consistency.
 quote-style = "double"
 
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  # You can add other tools like "ruff", "black", etc. here
+]
