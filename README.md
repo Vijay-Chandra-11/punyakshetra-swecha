@@ -81,6 +81,12 @@ For better maintainability, you can move the API URL to an environment variable.
 
 ---
 
+## License
+
+This project is licensed under the AGPLv3 License - see the [LICENSE](LICENSE) file for details.
+
+---
+
 ## 🌐 API Backend
 
 This frontend application is designed to interface with the API hosted at `https://api.corpus.swecha.org`. All operations for authentication, user management, and content records are handled through this backend.
