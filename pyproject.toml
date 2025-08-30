@@ -37,8 +37,6 @@ classifiers = [
 
 # --- Main Application Dependencies ---
 # These are the libraries required for the application to run.
-# --- Main Application Dependencies ---
-# These are the libraries required for the application to run.
 dependencies = [
     "fastapi",         # For building the web API to serve temple data.
     "uvicorn[standard]", # High-performance server for FastAPI.
@@ -46,9 +44,6 @@ dependencies = [
     "pydantic",        # For data validation and settings management.
     "beautifulsoup4",  # For parsing HTML content during web scraping.
     "requests",        # For making HTTP requests to fetch web pages.
-    "pandas",          # For data manipulation (was missing).
-    "python-dotenv",   # For managing environment variables (was missing).
-    "PyYAML",          # For YAML parsing (was missing).
 ]
 
 [project.urls]
