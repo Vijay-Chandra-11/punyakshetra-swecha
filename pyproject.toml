@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 # --- Core Project Metadata ---
-name = "punyaksetra_samacharamu"
+name = "punyaksetra-samacharamu"
 version = "0.1.0" # Start with 0.1.0 and increment as you release new versions.
 authors = [
   { name="V Vijay Chandra", email="vijaychandravinnakota11@gmail.com" }, # IMPORTANT: Replace with your actual email.
