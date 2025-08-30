@@ -1,4 +1,4 @@
-#Team Members
+# Team Members
 
 - Nuka Sumith Chandra — GitLab: @Sumith15  
 - Edupuganti Dheeraj Chandra — GitLab: @dheerajchandra28  
