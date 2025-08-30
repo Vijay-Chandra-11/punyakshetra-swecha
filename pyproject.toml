@@ -1,0 +1,74 @@
+# This file defines the project's metadata and build system requirements.
+# It is the standard configuration file for modern Python projects.
+
+[build-system]
+# Specifies the tools needed to build your project.
+# Setuptools is a standard and reliable choice.
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# --- Core Project Metadata ---
+name = "punyaksetra_samacharamu"
+version = "0.1.0" # Start with 0.1.0 and increment as you release new versions.
+authors = [
+  { name="V Vijay Chandra", email="vijaychandravinnakota11@gmail.com" }, # IMPORTANT: Replace with your actual email.
+]
+description = "A project to provide information about sacred places and build an English-Telugu corpus."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "AGPL-3.0-or-later" } # Specifies the AGPLv3 license for the project.
+
+# Classifiers help users find your project by categorizing it.
+# See a full list at https://pypi.org/classifiers/
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Operating System :: OS Independent",
+    "Topic :: Religion",
+    "Topic :: Text Processing :: Linguistic",
+    "Natural Language :: Telugu",
+]
+
+# --- Main Application Dependencies ---
+# These are the libraries required for the application to run.
+dependencies = [
+    "fastapi",         # For building the web API to serve temple data.
+    "uvicorn[standard]", # High-performance server for FastAPI.
+    "sqlalchemy",      # For database interaction (ORM).
+    "pydantic",        # For data validation and settings management.
+    "beautifulsoup4",  # For parsing HTML content during web scraping.
+    "requests",        # For making HTTP requests to fetch web pages.
+]
+
+[project.urls]
+# Provides helpful links related to your project.
+"Homepage" = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
+"Bug Tracker" = "https://gitlab.com/vijay1108/punyaksetra-samacharamu/-/issues"
+"Repository" = "https://gitlab.com/vijay1108/punyaksetra-samacharamu"
+
+# --- Optional Dependencies for Development ---
+# These tools are only needed for development and testing.
+[project.optional-dependencies]
+dev = [
+  "pytest", # The primary tool for running automated tests.
+]
+
+# --- Configuration for Development Tools ---
+# This section configures tools like the Ruff linter.
+[tool.ruff]
+# Enable Pyflakes (F) and pycodestyle (E) rules.
+select = ["E", "F"]
+ignore = []
+
+# Assume Python 3.10 for formatting and linting rules.
+target-version = "py310"
+
+[tool.ruff.format]
+# Use double quotes for strings for consistency.
+quote-style = "double"
