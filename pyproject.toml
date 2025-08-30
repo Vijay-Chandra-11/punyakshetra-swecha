@@ -16,7 +16,6 @@ authors = [
 ]
 description = "A project to provide information about sacred places in Telugu."
 readme = "README.md"
-requires-python = ">=3.8"
 license = { text = "AGPL-3.0-or-later" } # Specifies the license for the project.
 
 # Classifiers help users find your project by categorizing it.
@@ -62,6 +61,9 @@ target-version = "py310"
 [tool.ruff.format]
 # Use double quotes for strings for consistency.
 quote-style = "double"
+
+[tool.uv]
+python = "3.11"
 
 [project.optional-dependencies]
 dev = [
