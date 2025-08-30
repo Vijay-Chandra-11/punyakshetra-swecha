@@ -1,6 +1,7 @@
 # User Acquisition Strategy: Punyaksetra Samacharamu
 
 **Document Version:** 1.0
+
 **Date:** August 30, 2025
 
 ### 1. Executive Summary
